@@ -176,10 +176,8 @@
     <link rel="icon" href="<%= BASE_URL %>favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="<%= BASE_URL %>favicon.svg">
     <!-- DNS Prefetch for external domains -->
-    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
     <link rel="dns-prefetch" href="https://unpkg.com">
-    <link rel="preconnect" href="https://www.googletagmanager.com">
 
     <!--xxxxxxxxxxxx Google Fonts xxxxxxxxxxxx-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -203,15 +201,8 @@
 <!-- <!--       })(window,document,"clarity","script","YOUR_CLARITY_ID");
 <!-- <!--     </script>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E08VX9Z7F0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-E08VX9Z7F0');
-</script>
+    <!-- Cloudflare Web Analytics: cookieless, no personal data; also counts client-side route changes -->
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3d06784b186e41d7b7e38047b9fb0be4"}'></script>
   </head>
   <body>
     <noscript>
